@@ -4,7 +4,7 @@ Code and derived data for the paper
 
 > M.S. Suhail Razeeth, F. Fathima Nuha, M.M. Mufassirin. *Measured BI-RADS Concepts and Concept Leakage in Interpretable Breast Ultrasound Diagnosis Across Unseen Hospitals.* Manuscript under review, 2026.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24557052.svg)](https://doi.org/10.5281/zenodo.24557052)
 
 ## What this repository contains
 

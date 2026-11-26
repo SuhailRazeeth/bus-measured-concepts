@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or the derived data, please cite the software and the paper."
 title: "Measured BI-RADS Concepts and Concept Leakage in Interpretable Breast Ultrasound Diagnosis: code and derived data"
 type: software
-version: 1.0.0
+version: 1.0.2
 license: MIT
 authors:
   - family-names: Razeeth
@@ -18,5 +18,5 @@ keywords:
   - explainable artificial intelligence
   - BI-RADS
   - MedSAM
-# doi: 10.5281/zenodo.XXXXXXX   (add after the first Zenodo release)
-# repository-code: https://github.com/<user>/bus-measured-concepts
+doi: 10.5281/zenodo.24557052
+repository-code: https://github.com/SuhailRazeeth/bus-measured-concepts

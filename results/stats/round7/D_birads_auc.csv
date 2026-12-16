@@ -1,0 +1,12 @@
+descriptor,category,concept,n_pos,K64_f8,K128_f8,K256_f8,K128_f4,K128_f16,bf0.06,bf0.12,bf0.24
+Margin,non-circumscribed,g_spiculation,137,0.746,0.744,0.747,0.704,0.731,,,
+Margin,non-circumscribed,g_radial_cv,137,0.346,0.347,0.349,0.347,0.347,,,
+Margin,non-circumscribed,i_margin_blur,137,,,,,,0.569,0.569,0.569
+Margin,not circumscribed - spiculated,g_spiculation,33,0.743,0.738,0.737,0.723,0.72,,,
+Margin,indistinct/not circumscribed - indistinct,i_margin_blur,115,,,,,,0.583,0.583,0.583
+Echogenicity,heterogeneous,i_heterogeneity,57,,,,,,0.651,0.672,0.715
+Echogenicity,complex cystic,i_heterogeneity,11,,,,,,0.545,0.568,0.586
+Echogenicity,anechoic,i_hypoecho,15,,,,,,0.72,0.781,0.796
+Posterior_features,shadowing,i_post_shadow,50,,,,,,0.85,0.845,0.843
+Posterior_features,enhancement,i_post_shadow,36,,,,,,0.797,0.799,0.799
+Halo,yes,i_halo,55,,,,,,0.523,0.475,0.457

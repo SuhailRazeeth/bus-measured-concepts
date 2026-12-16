@@ -1,0 +1,313 @@
+backbone,model,threshold,net_benefit
+DINOv2,Black box,0.01,0.3223
+DINOv2,Black box,0.02,0.3174
+DINOv2,Black box,0.03,0.3128
+DINOv2,Black box,0.04,0.3069
+DINOv2,Black box,0.05,0.303
+DINOv2,Black box,0.06,0.3005
+DINOv2,Black box,0.07,0.2961
+DINOv2,Black box,0.08,0.2931
+DINOv2,Black box,0.09,0.2909
+DINOv2,Black box,0.1,0.2874
+DINOv2,Black box,0.125,0.2816
+DINOv2,Black box,0.15,0.2754
+DINOv2,Black box,0.175,0.2703
+DINOv2,Black box,0.2,0.2628
+DINOv2,Black box,0.225,0.2584
+DINOv2,Black box,0.25,0.2532
+DINOv2,Black box,0.275,0.2452
+DINOv2,Black box,0.3,0.2336
+DINOv2,Black box,0.325,0.2288
+DINOv2,Black box,0.35,0.2229
+DINOv2,Black box,0.375,0.2181
+DINOv2,Black box,0.4,0.2113
+DINOv2,Black box,0.425,0.2041
+DINOv2,Black box,0.45,0.1953
+DINOv2,Black box,0.475,0.1898
+DINOv2,Black box,0.5,0.1782
+DINOv2,Multitask black box,0.01,0.3308
+DINOv2,Multitask black box,0.02,0.321
+DINOv2,Multitask black box,0.03,0.3154
+DINOv2,Multitask black box,0.04,0.3114
+DINOv2,Multitask black box,0.05,0.3092
+DINOv2,Multitask black box,0.06,0.3031
+DINOv2,Multitask black box,0.07,0.2993
+DINOv2,Multitask black box,0.08,0.2971
+DINOv2,Multitask black box,0.09,0.2938
+DINOv2,Multitask black box,0.1,0.2916
+DINOv2,Multitask black box,0.125,0.2864
+DINOv2,Multitask black box,0.15,0.2761
+DINOv2,Multitask black box,0.175,0.2698
+DINOv2,Multitask black box,0.2,0.2653
+DINOv2,Multitask black box,0.225,0.2607
+DINOv2,Multitask black box,0.25,0.254
+DINOv2,Multitask black box,0.275,0.2484
+DINOv2,Multitask black box,0.3,0.244
+DINOv2,Multitask black box,0.325,0.2377
+DINOv2,Multitask black box,0.35,0.2319
+DINOv2,Multitask black box,0.375,0.2257
+DINOv2,Multitask black box,0.4,0.2174
+DINOv2,Multitask black box,0.425,0.2095
+DINOv2,Multitask black box,0.45,0.1998
+DINOv2,Multitask black box,0.475,0.1933
+DINOv2,Multitask black box,0.5,0.1865
+DINOv2,Joint CBM p=0.5,0.01,0.3396
+DINOv2,Joint CBM p=0.5,0.02,0.3331
+DINOv2,Joint CBM p=0.5,0.03,0.3237
+DINOv2,Joint CBM p=0.5,0.04,0.3177
+DINOv2,Joint CBM p=0.5,0.05,0.3094
+DINOv2,Joint CBM p=0.5,0.06,0.3041
+DINOv2,Joint CBM p=0.5,0.07,0.299
+DINOv2,Joint CBM p=0.5,0.08,0.2941
+DINOv2,Joint CBM p=0.5,0.09,0.2885
+DINOv2,Joint CBM p=0.5,0.1,0.2841
+DINOv2,Joint CBM p=0.5,0.125,0.2686
+DINOv2,Joint CBM p=0.5,0.15,0.2602
+DINOv2,Joint CBM p=0.5,0.175,0.2492
+DINOv2,Joint CBM p=0.5,0.2,0.2399
+DINOv2,Joint CBM p=0.5,0.225,0.2271
+DINOv2,Joint CBM p=0.5,0.25,0.2182
+DINOv2,Joint CBM p=0.5,0.275,0.2098
+DINOv2,Joint CBM p=0.5,0.3,0.2024
+DINOv2,Joint CBM p=0.5,0.325,0.1931
+DINOv2,Joint CBM p=0.5,0.35,0.1829
+DINOv2,Joint CBM p=0.5,0.375,0.1826
+DINOv2,Joint CBM p=0.5,0.4,0.1725
+DINOv2,Joint CBM p=0.5,0.425,0.1671
+DINOv2,Joint CBM p=0.5,0.45,0.164
+DINOv2,Joint CBM p=0.5,0.475,0.1581
+DINOv2,Joint CBM p=0.5,0.5,0.1593
+DINOv2,Sequential CBM,0.01,0.3396
+DINOv2,Sequential CBM,0.02,0.3329
+DINOv2,Sequential CBM,0.03,0.326
+DINOv2,Sequential CBM,0.04,0.319
+DINOv2,Sequential CBM,0.05,0.3118
+DINOv2,Sequential CBM,0.06,0.3045
+DINOv2,Sequential CBM,0.07,0.297
+DINOv2,Sequential CBM,0.08,0.2894
+DINOv2,Sequential CBM,0.09,0.2822
+DINOv2,Sequential CBM,0.1,0.2749
+DINOv2,Sequential CBM,0.125,0.2561
+DINOv2,Sequential CBM,0.15,0.2372
+DINOv2,Sequential CBM,0.175,0.2182
+DINOv2,Sequential CBM,0.2,0.2008
+DINOv2,Sequential CBM,0.225,0.1868
+DINOv2,Sequential CBM,0.25,0.1754
+DINOv2,Sequential CBM,0.275,0.1676
+DINOv2,Sequential CBM,0.3,0.152
+DINOv2,Sequential CBM,0.325,0.1549
+DINOv2,Sequential CBM,0.35,0.1525
+DINOv2,Sequential CBM,0.375,0.1397
+DINOv2,Sequential CBM,0.4,0.1376
+DINOv2,Sequential CBM,0.425,0.1323
+DINOv2,Sequential CBM,0.45,0.126
+DINOv2,Sequential CBM,0.475,0.1159
+DINOv2,Sequential CBM,0.5,0.1015
+DINOv2,"Hybrid CBM, penalty 0.1",0.01,0.3396
+DINOv2,"Hybrid CBM, penalty 0.1",0.02,0.3329
+DINOv2,"Hybrid CBM, penalty 0.1",0.03,0.326
+DINOv2,"Hybrid CBM, penalty 0.1",0.04,0.319
+DINOv2,"Hybrid CBM, penalty 0.1",0.05,0.3118
+DINOv2,"Hybrid CBM, penalty 0.1",0.06,0.3046
+DINOv2,"Hybrid CBM, penalty 0.1",0.07,0.2976
+DINOv2,"Hybrid CBM, penalty 0.1",0.08,0.2907
+DINOv2,"Hybrid CBM, penalty 0.1",0.09,0.2841
+DINOv2,"Hybrid CBM, penalty 0.1",0.1,0.2765
+DINOv2,"Hybrid CBM, penalty 0.1",0.125,0.259
+DINOv2,"Hybrid CBM, penalty 0.1",0.15,0.2448
+DINOv2,"Hybrid CBM, penalty 0.1",0.175,0.2342
+DINOv2,"Hybrid CBM, penalty 0.1",0.2,0.2224
+DINOv2,"Hybrid CBM, penalty 0.1",0.225,0.2116
+DINOv2,"Hybrid CBM, penalty 0.1",0.25,0.2052
+DINOv2,"Hybrid CBM, penalty 0.1",0.275,0.1969
+DINOv2,"Hybrid CBM, penalty 0.1",0.3,0.1921
+DINOv2,"Hybrid CBM, penalty 0.1",0.325,0.1875
+DINOv2,"Hybrid CBM, penalty 0.1",0.35,0.1774
+DINOv2,"Hybrid CBM, penalty 0.1",0.375,0.174
+DINOv2,"Hybrid CBM, penalty 0.1",0.4,0.1689
+DINOv2,"Hybrid CBM, penalty 0.1",0.425,0.1658
+DINOv2,"Hybrid CBM, penalty 0.1",0.45,0.1618
+DINOv2,"Hybrid CBM, penalty 0.1",0.475,0.162
+DINOv2,"Hybrid CBM, penalty 0.1",0.5,0.1573
+DINOv2,Black box with measured concepts,0.01,0.3254
+DINOv2,Black box with measured concepts,0.02,0.3221
+DINOv2,Black box with measured concepts,0.03,0.3161
+DINOv2,Black box with measured concepts,0.04,0.3103
+DINOv2,Black box with measured concepts,0.05,0.3059
+DINOv2,Black box with measured concepts,0.06,0.3028
+DINOv2,Black box with measured concepts,0.07,0.2995
+DINOv2,Black box with measured concepts,0.08,0.2978
+DINOv2,Black box with measured concepts,0.09,0.2949
+DINOv2,Black box with measured concepts,0.1,0.2915
+DINOv2,Black box with measured concepts,0.125,0.2865
+DINOv2,Black box with measured concepts,0.15,0.279
+DINOv2,Black box with measured concepts,0.175,0.2745
+DINOv2,Black box with measured concepts,0.2,0.2696
+DINOv2,Black box with measured concepts,0.225,0.2655
+DINOv2,Black box with measured concepts,0.25,0.2589
+DINOv2,Black box with measured concepts,0.275,0.252
+DINOv2,Black box with measured concepts,0.3,0.2423
+DINOv2,Black box with measured concepts,0.325,0.2371
+DINOv2,Black box with measured concepts,0.35,0.2321
+DINOv2,Black box with measured concepts,0.375,0.2287
+DINOv2,Black box with measured concepts,0.4,0.2231
+DINOv2,Black box with measured concepts,0.425,0.2166
+DINOv2,Black box with measured concepts,0.45,0.2101
+DINOv2,Black box with measured concepts,0.475,0.201
+DINOv2,Black box with measured concepts,0.5,0.1936
+BiomedCLIP,Black box,0.01,0.3295
+BiomedCLIP,Black box,0.02,0.3219
+BiomedCLIP,Black box,0.03,0.3146
+BiomedCLIP,Black box,0.04,0.3104
+BiomedCLIP,Black box,0.05,0.3073
+BiomedCLIP,Black box,0.06,0.301
+BiomedCLIP,Black box,0.07,0.2928
+BiomedCLIP,Black box,0.08,0.289
+BiomedCLIP,Black box,0.09,0.2864
+BiomedCLIP,Black box,0.1,0.2811
+BiomedCLIP,Black box,0.125,0.2712
+BiomedCLIP,Black box,0.15,0.2639
+BiomedCLIP,Black box,0.175,0.2566
+BiomedCLIP,Black box,0.2,0.2498
+BiomedCLIP,Black box,0.225,0.2429
+BiomedCLIP,Black box,0.25,0.2369
+BiomedCLIP,Black box,0.275,0.2307
+BiomedCLIP,Black box,0.3,0.2247
+BiomedCLIP,Black box,0.325,0.214
+BiomedCLIP,Black box,0.35,0.2085
+BiomedCLIP,Black box,0.375,0.2022
+BiomedCLIP,Black box,0.4,0.1957
+BiomedCLIP,Black box,0.425,0.1884
+BiomedCLIP,Black box,0.45,0.1811
+BiomedCLIP,Black box,0.475,0.1749
+BiomedCLIP,Black box,0.5,0.1679
+BiomedCLIP,Multitask black box,0.01,0.3317
+BiomedCLIP,Multitask black box,0.02,0.3243
+BiomedCLIP,Multitask black box,0.03,0.3166
+BiomedCLIP,Multitask black box,0.04,0.311
+BiomedCLIP,Multitask black box,0.05,0.3083
+BiomedCLIP,Multitask black box,0.06,0.303
+BiomedCLIP,Multitask black box,0.07,0.2998
+BiomedCLIP,Multitask black box,0.08,0.2974
+BiomedCLIP,Multitask black box,0.09,0.2946
+BiomedCLIP,Multitask black box,0.1,0.2888
+BiomedCLIP,Multitask black box,0.125,0.283
+BiomedCLIP,Multitask black box,0.15,0.2773
+BiomedCLIP,Multitask black box,0.175,0.2679
+BiomedCLIP,Multitask black box,0.2,0.2591
+BiomedCLIP,Multitask black box,0.225,0.2544
+BiomedCLIP,Multitask black box,0.25,0.2475
+BiomedCLIP,Multitask black box,0.275,0.2411
+BiomedCLIP,Multitask black box,0.3,0.2335
+BiomedCLIP,Multitask black box,0.325,0.2259
+BiomedCLIP,Multitask black box,0.35,0.2183
+BiomedCLIP,Multitask black box,0.375,0.2106
+BiomedCLIP,Multitask black box,0.4,0.2045
+BiomedCLIP,Multitask black box,0.425,0.1959
+BiomedCLIP,Multitask black box,0.45,0.189
+BiomedCLIP,Multitask black box,0.475,0.1861
+BiomedCLIP,Multitask black box,0.5,0.1743
+BiomedCLIP,Joint CBM p=0.5,0.01,0.3397
+BiomedCLIP,Joint CBM p=0.5,0.02,0.3335
+BiomedCLIP,Joint CBM p=0.5,0.03,0.3273
+BiomedCLIP,Joint CBM p=0.5,0.04,0.3212
+BiomedCLIP,Joint CBM p=0.5,0.05,0.3101
+BiomedCLIP,Joint CBM p=0.5,0.06,0.3052
+BiomedCLIP,Joint CBM p=0.5,0.07,0.3004
+BiomedCLIP,Joint CBM p=0.5,0.08,0.2941
+BiomedCLIP,Joint CBM p=0.5,0.09,0.2905
+BiomedCLIP,Joint CBM p=0.5,0.1,0.2862
+BiomedCLIP,Joint CBM p=0.5,0.125,0.2756
+BiomedCLIP,Joint CBM p=0.5,0.15,0.2639
+BiomedCLIP,Joint CBM p=0.5,0.175,0.2498
+BiomedCLIP,Joint CBM p=0.5,0.2,0.2377
+BiomedCLIP,Joint CBM p=0.5,0.225,0.2266
+BiomedCLIP,Joint CBM p=0.5,0.25,0.2194
+BiomedCLIP,Joint CBM p=0.5,0.275,0.2108
+BiomedCLIP,Joint CBM p=0.5,0.3,0.206
+BiomedCLIP,Joint CBM p=0.5,0.325,0.2008
+BiomedCLIP,Joint CBM p=0.5,0.35,0.1951
+BiomedCLIP,Joint CBM p=0.5,0.375,0.1864
+BiomedCLIP,Joint CBM p=0.5,0.4,0.1869
+BiomedCLIP,Joint CBM p=0.5,0.425,0.183
+BiomedCLIP,Joint CBM p=0.5,0.45,0.1819
+BiomedCLIP,Joint CBM p=0.5,0.475,0.1734
+BiomedCLIP,Joint CBM p=0.5,0.5,0.1691
+BiomedCLIP,Sequential CBM,0.01,0.3396
+BiomedCLIP,Sequential CBM,0.02,0.3329
+BiomedCLIP,Sequential CBM,0.03,0.326
+BiomedCLIP,Sequential CBM,0.04,0.319
+BiomedCLIP,Sequential CBM,0.05,0.3118
+BiomedCLIP,Sequential CBM,0.06,0.3045
+BiomedCLIP,Sequential CBM,0.07,0.2971
+BiomedCLIP,Sequential CBM,0.08,0.2897
+BiomedCLIP,Sequential CBM,0.09,0.2821
+BiomedCLIP,Sequential CBM,0.1,0.2746
+BiomedCLIP,Sequential CBM,0.125,0.2555
+BiomedCLIP,Sequential CBM,0.15,0.2357
+BiomedCLIP,Sequential CBM,0.175,0.218
+BiomedCLIP,Sequential CBM,0.2,0.2031
+BiomedCLIP,Sequential CBM,0.225,0.1858
+BiomedCLIP,Sequential CBM,0.25,0.176
+BiomedCLIP,Sequential CBM,0.275,0.1668
+BiomedCLIP,Sequential CBM,0.3,0.1567
+BiomedCLIP,Sequential CBM,0.325,0.1499
+BiomedCLIP,Sequential CBM,0.35,0.1441
+BiomedCLIP,Sequential CBM,0.375,0.1446
+BiomedCLIP,Sequential CBM,0.4,0.1374
+BiomedCLIP,Sequential CBM,0.425,0.1294
+BiomedCLIP,Sequential CBM,0.45,0.1226
+BiomedCLIP,Sequential CBM,0.475,0.1214
+BiomedCLIP,Sequential CBM,0.5,0.1101
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.01,0.3396
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.02,0.3329
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.03,0.326
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.04,0.319
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.05,0.3118
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.06,0.3047
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.07,0.2978
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.08,0.291
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.09,0.2841
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.1,0.2783
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.125,0.2599
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.15,0.2487
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.175,0.2393
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.2,0.228
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.225,0.2163
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.25,0.2078
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.275,0.1964
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.3,0.1858
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.325,0.1766
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.35,0.1679
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.375,0.1703
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.4,0.1684
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.425,0.163
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.45,0.1637
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.475,0.1588
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.5,0.153
+BiomedCLIP,Black box with measured concepts,0.01,0.3273
+BiomedCLIP,Black box with measured concepts,0.02,0.3194
+BiomedCLIP,Black box with measured concepts,0.03,0.3128
+BiomedCLIP,Black box with measured concepts,0.04,0.3062
+BiomedCLIP,Black box with measured concepts,0.05,0.3015
+BiomedCLIP,Black box with measured concepts,0.06,0.2991
+BiomedCLIP,Black box with measured concepts,0.07,0.297
+BiomedCLIP,Black box with measured concepts,0.08,0.294
+BiomedCLIP,Black box with measured concepts,0.09,0.2912
+BiomedCLIP,Black box with measured concepts,0.1,0.2861
+BiomedCLIP,Black box with measured concepts,0.125,0.28
+BiomedCLIP,Black box with measured concepts,0.15,0.2713
+BiomedCLIP,Black box with measured concepts,0.175,0.262
+BiomedCLIP,Black box with measured concepts,0.2,0.2557
+BiomedCLIP,Black box with measured concepts,0.225,0.2495
+BiomedCLIP,Black box with measured concepts,0.25,0.2419
+BiomedCLIP,Black box with measured concepts,0.275,0.2362
+BiomedCLIP,Black box with measured concepts,0.3,0.2292
+BiomedCLIP,Black box with measured concepts,0.325,0.2229
+BiomedCLIP,Black box with measured concepts,0.35,0.2164
+BiomedCLIP,Black box with measured concepts,0.375,0.2112
+BiomedCLIP,Black box with measured concepts,0.4,0.2029
+BiomedCLIP,Black box with measured concepts,0.425,0.1965
+BiomedCLIP,Black box with measured concepts,0.45,0.1909
+BiomedCLIP,Black box with measured concepts,0.475,0.1797
+BiomedCLIP,Black box with measured concepts,0.5,0.1726

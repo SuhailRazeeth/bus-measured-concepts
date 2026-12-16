@@ -1,0 +1,31 @@
+backbone,model,subset,n,n_malignant,auc,auc_ci,minus_bb
+DINOv2,Black box,all images,647,210,0.905,"+0.905 [+0.879, +0.927]",
+DINOv2,Black box,one per cluster,528,189,0.903,"+0.903 [+0.875, +0.929]",
+DINOv2,Black box,duplicates removed,425,176,0.905,"+0.905 [+0.874, +0.932]",
+DINOv2,Multitask black box,all images,647,210,0.892,"+0.891 [+0.863, +0.916]","-0.013 [-0.027, +0.001]"
+DINOv2,Multitask black box,one per cluster,528,189,0.889,"+0.889 [+0.859, +0.918]","-0.013 [-0.028, +0.002]"
+DINOv2,Multitask black box,duplicates removed,425,176,0.892,"+0.892 [+0.860, +0.922]","-0.013 [-0.030, +0.003]"
+DINOv2,Joint CBM p=0.5,all images,647,210,0.887,"+0.887 [+0.859, +0.911]","-0.018 [-0.036, -0.000]"
+DINOv2,Joint CBM p=0.5,one per cluster,528,189,0.888,"+0.888 [+0.860, +0.916]","-0.015 [-0.032, +0.004]"
+DINOv2,Joint CBM p=0.5,duplicates removed,425,176,0.895,"+0.894 [+0.863, +0.923]","-0.011 [-0.030, +0.009]"
+DINOv2,Sequential CBM,all images,647,210,0.705,"+0.704 [+0.659, +0.749]","-0.200 [-0.245, -0.156]"
+DINOv2,Sequential CBM,one per cluster,528,189,0.714,"+0.714 [+0.669, +0.758]","-0.189 [-0.234, -0.145]"
+DINOv2,Sequential CBM,duplicates removed,425,176,0.728,"+0.728 [+0.679, +0.777]","-0.177 [-0.227, -0.129]"
+DINOv2,"Hybrid CBM, penalty 0.1",all images,647,210,0.866,"+0.866 [+0.834, +0.895]","-0.039 [-0.060, -0.020]"
+DINOv2,"Hybrid CBM, penalty 0.1",one per cluster,528,189,0.862,"+0.862 [+0.829, +0.893]","-0.040 [-0.061, -0.020]"
+DINOv2,"Hybrid CBM, penalty 0.1",duplicates removed,425,176,0.862,"+0.862 [+0.824, +0.896]","-0.043 [-0.065, -0.022]"
+BiomedCLIP,Black box,all images,647,210,0.845,"+0.845 [+0.811, +0.876]",
+BiomedCLIP,Black box,one per cluster,528,189,0.847,"+0.846 [+0.813, +0.880]",
+BiomedCLIP,Black box,duplicates removed,425,176,0.855,"+0.855 [+0.817, +0.890]",
+BiomedCLIP,Multitask black box,all images,647,210,0.85,"+0.850 [+0.817, +0.880]","+0.005 [-0.008, +0.018]"
+BiomedCLIP,Multitask black box,one per cluster,528,189,0.848,"+0.849 [+0.814, +0.881]","+0.002 [-0.012, +0.016]"
+BiomedCLIP,Multitask black box,duplicates removed,425,176,0.855,"+0.855 [+0.815, +0.890]","-0.000 [-0.015, +0.015]"
+BiomedCLIP,Joint CBM p=0.5,all images,647,210,0.839,"+0.838 [+0.805, +0.870]","-0.007 [-0.022, +0.009]"
+BiomedCLIP,Joint CBM p=0.5,one per cluster,528,189,0.837,"+0.837 [+0.801, +0.871]","-0.009 [-0.025, +0.007]"
+BiomedCLIP,Joint CBM p=0.5,duplicates removed,425,176,0.845,"+0.845 [+0.807, +0.881]","-0.010 [-0.027, +0.008]"
+BiomedCLIP,Sequential CBM,all images,647,210,0.759,"+0.759 [+0.718, +0.798]","-0.085 [-0.126, -0.045]"
+BiomedCLIP,Sequential CBM,one per cluster,528,189,0.764,"+0.764 [+0.723, +0.804]","-0.083 [-0.124, -0.041]"
+BiomedCLIP,Sequential CBM,duplicates removed,425,176,0.773,"+0.773 [+0.725, +0.817]","-0.082 [-0.126, -0.040]"
+BiomedCLIP,"Hybrid CBM, penalty 0.1",all images,647,210,0.835,"+0.834 [+0.800, +0.866]","-0.010 [-0.031, +0.011]"
+BiomedCLIP,"Hybrid CBM, penalty 0.1",one per cluster,528,189,0.834,"+0.834 [+0.798, +0.869]","-0.013 [-0.034, +0.010]"
+BiomedCLIP,"Hybrid CBM, penalty 0.1",duplicates removed,425,176,0.836,"+0.836 [+0.796, +0.873]","-0.019 [-0.043, +0.005]"

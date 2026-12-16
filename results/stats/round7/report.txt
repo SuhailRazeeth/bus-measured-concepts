@@ -1,0 +1,121 @@
+ROUND 7 ANALYSES (supervisor review)
+
+A  BUSI WITHOUT NEAR-DUPLICATES: AUC [95% image bootstrap CI] and difference to the black box
+  backbone                   model             subset   n  n_malignant   auc                  auc_ci                minus_bb
+    DINOv2               Black box         all images 647          210 0.905 +0.905 [+0.879, +0.927]                        
+    DINOv2               Black box    one per cluster 528          189 0.903 +0.903 [+0.875, +0.929]                        
+    DINOv2               Black box duplicates removed 425          176 0.905 +0.905 [+0.874, +0.932]                        
+    DINOv2     Multitask black box         all images 647          210 0.892 +0.891 [+0.863, +0.916] -0.013 [-0.027, +0.001]
+    DINOv2     Multitask black box    one per cluster 528          189 0.889 +0.889 [+0.859, +0.918] -0.013 [-0.028, +0.002]
+    DINOv2     Multitask black box duplicates removed 425          176 0.892 +0.892 [+0.860, +0.922] -0.013 [-0.030, +0.003]
+    DINOv2         Joint CBM p=0.5         all images 647          210 0.887 +0.887 [+0.859, +0.911] -0.018 [-0.036, -0.000]
+    DINOv2         Joint CBM p=0.5    one per cluster 528          189 0.888 +0.888 [+0.860, +0.916] -0.015 [-0.032, +0.004]
+    DINOv2         Joint CBM p=0.5 duplicates removed 425          176 0.895 +0.894 [+0.863, +0.923] -0.011 [-0.030, +0.009]
+    DINOv2          Sequential CBM         all images 647          210 0.705 +0.704 [+0.659, +0.749] -0.200 [-0.245, -0.156]
+    DINOv2          Sequential CBM    one per cluster 528          189 0.714 +0.714 [+0.669, +0.758] -0.189 [-0.234, -0.145]
+    DINOv2          Sequential CBM duplicates removed 425          176 0.728 +0.728 [+0.679, +0.777] -0.177 [-0.227, -0.129]
+    DINOv2 Hybrid CBM, penalty 0.1         all images 647          210 0.866 +0.866 [+0.834, +0.895] -0.039 [-0.060, -0.020]
+    DINOv2 Hybrid CBM, penalty 0.1    one per cluster 528          189 0.862 +0.862 [+0.829, +0.893] -0.040 [-0.061, -0.020]
+    DINOv2 Hybrid CBM, penalty 0.1 duplicates removed 425          176 0.862 +0.862 [+0.824, +0.896] -0.043 [-0.065, -0.022]
+BiomedCLIP               Black box         all images 647          210 0.845 +0.845 [+0.811, +0.876]                        
+BiomedCLIP               Black box    one per cluster 528          189 0.847 +0.846 [+0.813, +0.880]                        
+BiomedCLIP               Black box duplicates removed 425          176 0.855 +0.855 [+0.817, +0.890]                        
+BiomedCLIP     Multitask black box         all images 647          210 0.850 +0.850 [+0.817, +0.880] +0.005 [-0.008, +0.018]
+BiomedCLIP     Multitask black box    one per cluster 528          189 0.848 +0.849 [+0.814, +0.881] +0.002 [-0.012, +0.016]
+BiomedCLIP     Multitask black box duplicates removed 425          176 0.855 +0.855 [+0.815, +0.890] -0.000 [-0.015, +0.015]
+BiomedCLIP         Joint CBM p=0.5         all images 647          210 0.839 +0.838 [+0.805, +0.870] -0.007 [-0.022, +0.009]
+BiomedCLIP         Joint CBM p=0.5    one per cluster 528          189 0.837 +0.837 [+0.801, +0.871] -0.009 [-0.025, +0.007]
+BiomedCLIP         Joint CBM p=0.5 duplicates removed 425          176 0.845 +0.845 [+0.807, +0.881] -0.010 [-0.027, +0.008]
+BiomedCLIP          Sequential CBM         all images 647          210 0.759 +0.759 [+0.718, +0.798] -0.085 [-0.126, -0.045]
+BiomedCLIP          Sequential CBM    one per cluster 528          189 0.764 +0.764 [+0.723, +0.804] -0.083 [-0.124, -0.041]
+BiomedCLIP          Sequential CBM duplicates removed 425          176 0.773 +0.773 [+0.725, +0.817] -0.082 [-0.126, -0.040]
+BiomedCLIP Hybrid CBM, penalty 0.1         all images 647          210 0.835 +0.834 [+0.800, +0.866] -0.010 [-0.031, +0.011]
+BiomedCLIP Hybrid CBM, penalty 0.1    one per cluster 528          189 0.834 +0.834 [+0.798, +0.869] -0.013 [-0.034, +0.010]
+BiomedCLIP Hybrid CBM, penalty 0.1 duplicates removed 425          176 0.836 +0.836 [+0.796, +0.873] -0.019 [-0.043, +0.005]
+
+B  DECISION CURVES: difference in net benefit to the black box, pooled [95% CI]
+  backbone                            model                   dNB_2pct                   dNB_5pct                  dNB_10pct                  dNB_20pct
+    DINOv2              Multitask black box +0.0036 [-0.0026, +0.0107] +0.0063 [-0.0013, +0.0153] +0.0042 [-0.0022, +0.0119] +0.0024 [-0.0071, +0.0122]
+    DINOv2                  Joint CBM p=0.5 +0.0157 [+0.0062, +0.0263] +0.0067 [-0.0032, +0.0178] -0.0031 [-0.0143, +0.0092] -0.0228 [-0.0328, -0.0119]
+    DINOv2                   Sequential CBM +0.0155 [+0.0060, +0.0261] +0.0091 [-0.0027, +0.0223] -0.0121 [-0.0256, +0.0025] -0.0618 [-0.0792, -0.0424]
+    DINOv2          Hybrid CBM, penalty 0.1 +0.0155 [+0.0060, +0.0261] +0.0091 [-0.0027, +0.0223] -0.0106 [-0.0240, +0.0038] -0.0403 [-0.0539, -0.0246]
+    DINOv2 Black box with measured concepts +0.0046 [-0.0008, +0.0105] +0.0029 [-0.0035, +0.0095] +0.0043 [-0.0021, +0.0117] +0.0068 [-0.0002, +0.0148]
+BiomedCLIP              Multitask black box +0.0026 [-0.0039, +0.0096] +0.0010 [-0.0051, +0.0074] +0.0077 [-0.0021, +0.0196] +0.0093 [-0.0000, +0.0205]
+BiomedCLIP                  Joint CBM p=0.5 +0.0117 [+0.0034, +0.0212] +0.0029 [-0.0052, +0.0122] +0.0052 [-0.0084, +0.0200] -0.0120 [-0.0230, +0.0008]
+BiomedCLIP                   Sequential CBM +0.0111 [+0.0026, +0.0207] +0.0047 [-0.0053, +0.0167] -0.0062 [-0.0214, +0.0110] -0.0464 [-0.0677, -0.0244]
+BiomedCLIP          Hybrid CBM, penalty 0.1 +0.0111 [+0.0026, +0.0207] +0.0047 [-0.0053, +0.0167] -0.0027 [-0.0180, +0.0144] -0.0216 [-0.0399, -0.0019]
+BiomedCLIP Black box with measured concepts -0.0024 [-0.0083, +0.0030] -0.0059 [-0.0133, +0.0014] +0.0049 [-0.0038, +0.0150] +0.0060 [-0.0021, +0.0149]
+
+C  LESION SIZE TERTILES (within dataset): AUC and difference to the black box, pooled
+  backbone                            model  small_n               small_auc  medium_n              medium_auc  large_n               large_auc          small_minus_bb         medium_minus_bb          large_minus_bb
+    DINOv2                        Black box      851 +0.860 [+0.796, +0.915]       852 +0.927 [+0.903, +0.949]      851 +0.908 [+0.872, +0.939]                     NaN                     NaN                     NaN
+    DINOv2              Multitask black box      851 +0.871 [+0.804, +0.925]       852 +0.915 [+0.887, +0.940]      851 +0.914 [+0.876, +0.945] +0.011 [-0.008, +0.030] -0.012 [-0.030, +0.005] +0.006 [-0.006, +0.019]
+    DINOv2                  Joint CBM p=0.5      851 +0.869 [+0.801, +0.925]       852 +0.919 [+0.894, +0.942]      851 +0.894 [+0.856, +0.927] +0.009 [-0.018, +0.036] -0.009 [-0.025, +0.007] -0.014 [-0.030, +0.002]
+    DINOv2                   Sequential CBM      851 +0.790 [+0.709, +0.860]       852 +0.855 [+0.810, +0.895]      851 +0.826 [+0.759, +0.874] -0.070 [-0.123, -0.020] -0.072 [-0.110, -0.040] -0.082 [-0.137, -0.040]
+    DINOv2          Hybrid CBM, penalty 0.1      851 +0.863 [+0.791, +0.919]       852 +0.898 [+0.864, +0.929]      851 +0.891 [+0.849, +0.929] +0.003 [-0.031, +0.032] -0.030 [-0.052, -0.009] -0.016 [-0.038, +0.003]
+    DINOv2 Black box with measured concepts      851 +0.865 [+0.792, +0.924]       852 +0.927 [+0.902, +0.947]      851 +0.906 [+0.864, +0.940] +0.005 [-0.017, +0.027] -0.001 [-0.014, +0.014] -0.002 [-0.017, +0.012]
+BiomedCLIP                        Black box      851 +0.875 [+0.819, +0.922]       852 +0.865 [+0.812, +0.907]      851 +0.901 [+0.861, +0.934]                     NaN                     NaN                     NaN
+BiomedCLIP              Multitask black box      851 +0.866 [+0.802, +0.914]       852 +0.888 [+0.846, +0.923]      851 +0.907 [+0.870, +0.939] -0.009 [-0.032, +0.011] +0.022 [+0.005, +0.042] +0.006 [-0.006, +0.019]
+BiomedCLIP                  Joint CBM p=0.5      851 +0.851 [+0.780, +0.906]       852 +0.868 [+0.822, +0.909]      851 +0.888 [+0.844, +0.925] -0.024 [-0.060, +0.007] +0.003 [-0.021, +0.026] -0.013 [-0.030, +0.004]
+BiomedCLIP                   Sequential CBM      851 +0.807 [+0.733, +0.874]       852 +0.854 [+0.809, +0.894]      851 +0.829 [+0.763, +0.878] -0.068 [-0.117, -0.021] -0.011 [-0.054, +0.042] -0.072 [-0.121, -0.031]
+BiomedCLIP          Hybrid CBM, penalty 0.1      851 +0.848 [+0.770, +0.909]       852 +0.889 [+0.852, +0.922]      851 +0.905 [+0.869, +0.936] -0.027 [-0.061, +0.003] +0.023 [+0.003, +0.052] +0.005 [-0.008, +0.019]
+BiomedCLIP Black box with measured concepts      851 +0.851 [+0.788, +0.904]       852 +0.870 [+0.822, +0.908]      851 +0.900 [+0.860, +0.935] -0.024 [-0.064, +0.009] +0.005 [-0.014, +0.025] -0.000 [-0.012, +0.010]
+
+D1 CONCEPT PARAMETERS: Spearman correlation with the default setting (all MedSAM masks)
+        concept  setting  default  spearman_vs_default
+    g_radial_cv   K64_f8    False                1.000
+  g_spiculation   K64_f8    False                0.993
+    g_radial_cv  K128_f8     True                1.000
+  g_spiculation  K128_f8     True                1.000
+    g_radial_cv  K256_f8    False                1.000
+  g_spiculation  K256_f8    False                0.997
+    g_radial_cv  K128_f4    False                1.000
+  g_spiculation  K128_f4    False                0.822
+    g_radial_cv K128_f16    False                1.000
+  g_spiculation K128_f16    False                0.944
+     i_hypoecho   bf0.06    False                0.800
+i_heterogeneity   bf0.06    False                0.971
+  i_post_shadow   bf0.06    False                0.998
+  i_margin_blur   bf0.06    False                1.000
+         i_halo   bf0.06    False                0.707
+     i_hypoecho   bf0.12     True                1.000
+i_heterogeneity   bf0.12     True                1.000
+  i_post_shadow   bf0.12     True                1.000
+  i_margin_blur   bf0.12     True                1.000
+         i_halo   bf0.12     True                1.000
+     i_hypoecho   bf0.24    False                0.758
+i_heterogeneity   bf0.24    False                0.936
+  i_post_shadow   bf0.24    False                0.990
+  i_margin_blur   bf0.24    False                1.000
+         i_halo   bf0.24    False                0.712
+
+D2 CONCEPT PARAMETERS: oriented AUC of the expected BI-RADS pairs on BrEaST (MedSAM masks)
+        descriptor                                  category         concept  n_pos  K64_f8  K128_f8  K256_f8  K128_f4  K128_f16  bf0.06  bf0.12  bf0.24
+            Margin                         non-circumscribed   g_spiculation    137   0.746    0.744    0.747    0.704     0.731     NaN     NaN     NaN
+            Margin                         non-circumscribed     g_radial_cv    137   0.346    0.347    0.349    0.347     0.347     NaN     NaN     NaN
+            Margin                         non-circumscribed   i_margin_blur    137     NaN      NaN      NaN      NaN       NaN   0.569   0.569   0.569
+            Margin            not circumscribed - spiculated   g_spiculation     33   0.743    0.738    0.737    0.723     0.720     NaN     NaN     NaN
+            Margin indistinct/not circumscribed - indistinct   i_margin_blur    115     NaN      NaN      NaN      NaN       NaN   0.583   0.583   0.583
+      Echogenicity                             heterogeneous i_heterogeneity     57     NaN      NaN      NaN      NaN       NaN   0.651   0.672   0.715
+      Echogenicity                            complex cystic i_heterogeneity     11     NaN      NaN      NaN      NaN       NaN   0.545   0.568   0.586
+      Echogenicity                                  anechoic      i_hypoecho     15     NaN      NaN      NaN      NaN       NaN   0.720   0.781   0.796
+Posterior_features                                 shadowing   i_post_shadow     50     NaN      NaN      NaN      NaN       NaN   0.850   0.845   0.843
+Posterior_features                               enhancement   i_post_shadow     36     NaN      NaN      NaN      NaN       NaN   0.797   0.799   0.799
+              Halo                                       yes          i_halo     55     NaN      NaN      NaN      NaN       NaN   0.523   0.475   0.457
+
+B  NET BENEFIT at selected thresholds (pooled, no recalibration)
+threshold                                      0.02    0.05    0.10    0.20
+backbone   model                                                           
+BiomedCLIP Black box                         0.3219  0.3073  0.2811  0.2498
+           Black box with measured concepts  0.3194  0.3015  0.2861  0.2557
+           Hybrid CBM, penalty 0.1           0.3329  0.3118  0.2783  0.2280
+           Joint CBM p=0.5                   0.3335  0.3101  0.2862  0.2377
+           Multitask black box               0.3243  0.3083  0.2888  0.2591
+           Sequential CBM                    0.3329  0.3118  0.2746  0.2031
+DINOv2     Black box                         0.3174  0.3030  0.2874  0.2628
+           Black box with measured concepts  0.3221  0.3059  0.2915  0.2696
+           Hybrid CBM, penalty 0.1           0.3329  0.3118  0.2765  0.2224
+           Joint CBM p=0.5                   0.3331  0.3094  0.2841  0.2399
+           Multitask black box               0.3210  0.3092  0.2916  0.2653
+           Sequential CBM                    0.3329  0.3118  0.2749  0.2008
+

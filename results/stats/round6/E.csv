@@ -1,0 +1,19 @@
+backbone,model,R2_vs_MedSAM,R2_vs_radiologist
+DINOv2,Joint CBM p=0.5,0.311,0.26
+DINOv2,Joint CBM p=0,0.338,0.29
+DINOv2,Sequential CBM,0.451,0.388
+DINOv2,Independent CBM,0.445,0.387
+DINOv2,"Hybrid CBM, penalty 0.1",0.414,0.358
+DINOv2,"Hybrid CBM, penalty 1.0",0.413,0.339
+DINOv2,Shuffled-concept CBM,-0.09,-0.07
+DINOv2,Shuffled-concept hybrid,-0.025,-0.024
+DINOv2,Multitask black box,0.413,0.356
+BiomedCLIP,Joint CBM p=0.5,0.252,0.203
+BiomedCLIP,Joint CBM p=0,0.275,0.214
+BiomedCLIP,Sequential CBM,0.417,0.34
+BiomedCLIP,Independent CBM,0.413,0.337
+BiomedCLIP,"Hybrid CBM, penalty 0.1",0.38,0.313
+BiomedCLIP,"Hybrid CBM, penalty 1.0",0.357,0.294
+BiomedCLIP,Shuffled-concept CBM,-0.156,-0.161
+BiomedCLIP,Shuffled-concept hybrid,-0.064,-0.058
+BiomedCLIP,Multitask black box,0.349,0.292

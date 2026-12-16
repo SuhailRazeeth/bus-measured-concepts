@@ -41,4 +41,8 @@ python -u 16_revision_figures.py
 python -u 18_local_recalibration.py
 bash run_tier3.sh     # joint CBM p = 0, independent CBM, measured concept black box, hybrid box robustness, 19
 python -u 20_round5.py   # leakage with refitted predictors, descriptor AUCs adjusted for malignancy
+python -u 21_round6.py   # sequential faithfulness, descriptor validation, BUSI near duplicates
+python -u 22_round7.py   # BUSI de-duplication, decision curves, lesion size, concept parameter sensitivity
+bash run_tier4_beta.sh   # residual penalty sweep of the hybrid (0.01 to 3.0) and 23_beta_sweep.py
+python -u 24_gpu_hours.py   # total GPU hours from the training logs
 echo "[$(date '+%F %T')] ALL DONE"

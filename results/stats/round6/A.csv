@@ -1,0 +1,29 @@
+backbone,model,delta_re,ci95,ci975,lower975,NI_002_at_975
+DINOv2,Multitask black box,0.0026,"[-0.012, +0.017]","[-0.017, +0.022]",-0.0168,True
+DINOv2,Joint CBM p=0.25,-0.0047,"[-0.041, +0.031]","[-0.052, +0.042]",-0.0519,False
+DINOv2,Joint CBM p=0.5,-0.0113,"[-0.043, +0.021]","[-0.053, +0.031]",-0.0533,False
+DINOv2,Joint CBM p=0.75,-0.025,"[-0.085, +0.035]","[-0.104, +0.054]",-0.1041,False
+DINOv2,Joint CBM p=1.0,-0.062,"[-0.144, +0.020]","[-0.170, +0.046]",-0.1701,False
+DINOv2,"Joint CBM, 6 geometry concepts",-0.0244,"[-0.067, +0.018]","[-0.081, +0.032]",-0.0806,False
+DINOv2,Shuffled-concept CBM,-0.0254,"[-0.081, +0.031]","[-0.099, +0.048]",-0.0989,False
+DINOv2,Sequential CBM,-0.0825,"[-0.133, -0.032]","[-0.149, -0.016]",-0.1493,False
+DINOv2,"Hybrid CBM, penalty 0.1",-0.0127,"[-0.029, +0.003]","[-0.034, +0.008]",-0.0337,False
+DINOv2,"Hybrid CBM, penalty 1.0",-0.053,"[-0.091, -0.015]","[-0.103, -0.003]",-0.1026,False
+DINOv2,Shuffled-concept hybrid,-0.0066,"[-0.024, +0.011]","[-0.029, +0.016]",-0.0291,False
+DINOv2,Shuffled-concept multitask,-0.0016,"[-0.012, +0.009]","[-0.015, +0.012]",-0.0152,True
+DINOv2,Joint CBM p=0,-0.0106,"[-0.042, +0.021]","[-0.052, +0.031]",-0.0522,False
+DINOv2,Independent CBM,-0.083,"[-0.129, -0.037]","[-0.143, -0.023]",-0.1429,False
+DINOv2,Black box with measured concepts,0.0037,"[-0.018, +0.025]","[-0.024, +0.032]",-0.0245,False
+BiomedCLIP,Multitask black box,0.0074,"[-0.002, +0.017]","[-0.005, +0.020]",-0.0051,True
+BiomedCLIP,Joint CBM p=0.25,-0.0051,"[-0.040, +0.029]","[-0.050, +0.040]",-0.0504,False
+BiomedCLIP,Joint CBM p=0.5,-0.0111,"[-0.044, +0.022]","[-0.054, +0.032]",-0.0545,False
+BiomedCLIP,"Joint CBM, 6 geometry concepts",-0.0144,"[-0.070, +0.041]","[-0.088, +0.059]",-0.0875,False
+BiomedCLIP,Shuffled-concept CBM,-0.014,"[-0.042, +0.014]","[-0.050, +0.022]",-0.0502,False
+BiomedCLIP,Sequential CBM,-0.0713,"[-0.121, -0.022]","[-0.136, -0.007]",-0.136,False
+BiomedCLIP,"Hybrid CBM, penalty 0.1",-0.0025,"[-0.015, +0.010]","[-0.020, +0.015]",-0.0195,True
+BiomedCLIP,"Hybrid CBM, penalty 1.0",-0.0341,"[-0.079, +0.011]","[-0.093, +0.025]",-0.0933,False
+BiomedCLIP,Shuffled-concept hybrid,-0.0072,"[-0.025, +0.010]","[-0.030, +0.016]",-0.0301,False
+BiomedCLIP,Shuffled-concept multitask,0.0047,"[-0.005, +0.014]","[-0.008, +0.017]",-0.0081,True
+BiomedCLIP,Joint CBM p=0,-0.0045,"[-0.035, +0.026]","[-0.044, +0.035]",-0.0441,False
+BiomedCLIP,Independent CBM,-0.0725,"[-0.120, -0.025]","[-0.135, -0.010]",-0.1345,False
+BiomedCLIP,Black box with measured concepts,0.0012,"[-0.010, +0.012]","[-0.013, +0.016]",-0.0132,True

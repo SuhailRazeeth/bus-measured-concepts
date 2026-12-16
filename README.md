@@ -70,6 +70,10 @@ Finished runs are skipped, so the pipeline can be restarted. The main steps are:
 | Local recalibration | `18_local_recalibration.py` | IV-G | no |
 | Hartung and Knapp estimator, leakage CIs, fair correction, Holm, secondary outcomes | `19_revision3.py` | IV | no |
 | Leakage with refitted predictors, malignancy adjusted descriptor AUCs | `20_round5.py` | IV-A, IV-C | no |
+| Sequential faithfulness, descriptor validation by lower limits, BUSI near duplicates | `21_round6.py` | Results, Table S5 | no |
+| BUSI de-duplication, decision curves, lesion size tertiles, concept parameter sensitivity | `22_round7.py` | Tables S5 to S9, Fig. S1 | no |
+| Residual penalty sweep of the hybrid (0.01, 0.03, 0.1, 0.3, 1.0, 3.0) | `run_tier4_beta.sh`, `23_beta_sweep.py` | Table S10, Fig. S2 | yes / no |
+| Total GPU hours of all training runs | `24_gpu_hours.py` | Implementation | no |
 | Figures | `13_figures.py`, `16_revision_figures.py` | figures | no |
 
 `05_pilot_experiments.py` and `06_pilot2.py` belong to an earlier feasibility pilot and are kept because later
@@ -79,7 +83,7 @@ scripts import helper functions from them.
 
 `results/stats/` holds the tables behind the paper (`main_table.csv`, `noninferiority.csv`, `contrasts.csv`,
 `scanners.csv`, `fewshot_gain.csv`, `selection.csv`) and the full reports of the revision analyses
-(`third_round_analyses.txt`, `round5_analyses.txt`). `results/figures/` holds the figures and their data.
+(`third_round_analyses.txt`, `round5_analyses.txt`, and the `round6/`, `round7/` and `round8/` folders). `results/figures/` holds the figures and their data.
 
 ## Notes
 
